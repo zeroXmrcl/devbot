@@ -134,13 +134,9 @@ Your `.env` file will be automatically loaded into the container.
 
 ## 📜 License
 
-This project uses a **custom license**.
+[PolyForm Noncommercial 1.0.0](LICENSE). You may use, modify, and share this code for noncommercial purposes only; commercial use is not permitted. It comes as is, without any warranty, and you use it at your own risk.
 
-- You may use, modify, and distribute this project for **private and internal commercial use** without asking for permission.
-- **Claiming this project as your own original work is strictly prohibited.**
-- Proper credit to the original author (**0xmrcl**) must be retained in all distributions and derivative works.
-
-See the [`LICENSE`](./LICENSE) file for full terms.
+Copyright 2026 [zeroXmrcl](https://github.com/zeroXmrcl).
 
 ---
 ## 🤝 Contributing
