@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow the calendar scheme `YYYY.FEATURE.PATCH`.
 
-## [Unreleased]
+## [2026.2.2] - 2027-01-01
 
 ### Changed
 
